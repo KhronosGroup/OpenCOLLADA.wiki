@@ -1,1 +1,1 @@
-[OpenCOLLADA Tools](OpenCOLLADA-Tools) - Links to several OpenCOLLADA tools available for download.
+[OpenCOLLADA Tools](https://github.com/KhronosGroup/OpenCOLLADA/wiki/OpenCOLLADA-Tools) - Links to several OpenCOLLADA tools available for download.
