@@ -1,1 +1,1 @@
-[OpenCOLLADA Tools](OpenCOLLADA Tools) - Links to several OpenCOLLADA tools available for download.
+[OpenCOLLADA Tools](OpenCOLLADA-Tools) - Links to several OpenCOLLADA tools available for download.
