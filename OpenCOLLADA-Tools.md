@@ -7,6 +7,35 @@
 		<th align="center" width="80">Architecture</th>
 		<th align="center">Description</th>
 	</tr>
+
+	<tr>
+		<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMax_x86_1.4.0.msi">Download</a></td>
+		<td align="center" rowspan="5">1.4.0<br>2013-03-20</td>
+		<td align="center" rowspan="4">.msi</td>
+		<td align="center" rowspan="4">Windows</td>
+		<td align="center">32-bit</td>
+		<td rowspan="2">OpenCOLLADA for 3ds Max</td>
+	</tr>
+	<tr>
+		<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMax_x64_1.4.0.msi">Download</a></td>
+		<td align="center">x64</td>
+		<tr>
+			<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMaya_x86_1.4.0.msi">Download</a></td>
+			<td align="center">32-bit</td>
+			<td rowspan="3">OpenCOLLADA for Maya</td>
+		</tr>
+		<tr>
+			<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMaya_x64_1.4.0.msi">Download</a></td>
+			<td align="center">x64</td>
+		</tr>
+		<tr>
+			<td align="center">to be available soon</a></td>
+			<td align="center">.zip</td>
+			<td align="center">Mac OS X SL</td>
+			<td align="center">universal</td>
+		</tr>
+	</tr>
+
 	<tr>
 		<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/OpenCOLLADA_3ds_Max_1.3.1_x86.msi">Download</a></td>
 		<td align="center" rowspan="5">1.3.0<br>2011-01-31</td>
