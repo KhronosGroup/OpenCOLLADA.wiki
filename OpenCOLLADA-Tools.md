@@ -14,7 +14,7 @@
 		<td align="center" rowspan="4">.msi</td>
 		<td align="center" rowspan="4">Windows</td>
 		<td align="center">32-bit</td>
-		<td rowspan="2">OpenCOLLADA for 3ds Max</td>
+		<td rowspan="2">OpenCOLLADA for 3ds Max [2009-2013]</td>
 	</tr>
 	<tr>
 		<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMax_x64_1.4.0.msi">Download</a></td>
@@ -22,7 +22,7 @@
 		<tr>
 			<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMaya_x86_1.4.0.msi">Download</a></td>
 			<td align="center">32-bit</td>
-			<td rowspan="3">OpenCOLLADA for Maya</td>
+			<td rowspan="3">OpenCOLLADA for Maya [2009-2013]</td>
 		</tr>
 		<tr>
 			<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMaya_x64_1.4.0.msi">Download</a></td>
