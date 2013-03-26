@@ -26,7 +26,7 @@
 
 			<td align="center">32-bit</td>
 						<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMaya_x86_1.4.0.msi">Download</a></td>
-			<td rowspan="3">OpenCOLLADA for Maya [2009-2013]</td>
+			<td rowspan="3">OpenCOLLADA for Maya [2010-2013]</td>
 		</tr>
 		<tr>
 
@@ -35,10 +35,10 @@
 		</tr>
 		<tr>
 			<td align="center">.zip</td>
-			<td align="center">Mac OS X SL</td>
+			<td align="center">Mac OS X</td>
 			
 			<td align="center">universal</td>
-			<td align="center">coming soon</a></td>
+			<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADA_Maya_1.4.0_macosx.zip">Download</a></td>
 		</tr>
 	</tr>
 
