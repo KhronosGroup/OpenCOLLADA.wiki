@@ -11,7 +11,7 @@
 
 	<tr>
 		
-		<td align="center" rowspan="5">1.4.1<br>2013-03-20</td>
+		<td align="center" rowspan="5">1.4.1<br>2013-05-08</td>
 		<td align="center" rowspan="4">.msi</td>
 		<td align="center" rowspan="4">Windows</td>
 		<td align="center">32-bit</td>
