@@ -11,27 +11,27 @@
 
 	<tr>
 		
-		<td align="center" rowspan="5">1.4.0<br>2013-03-20</td>
+		<td align="center" rowspan="5">1.4.1<br>2013-03-20</td>
 		<td align="center" rowspan="4">.msi</td>
 		<td align="center" rowspan="4">Windows</td>
 		<td align="center">32-bit</td>
-		<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMax_x86_1.4.0.msi">Download</a></td>
+		<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMax_x86_1.4.1.msi">Download</a></td>
 		<td rowspan="2">OpenCOLLADA for 3ds Max [2009-2013]</td>
 	</tr>
 	<tr>
 
 		<td align="center">x64</td>
-		<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMax_x64_1.4.0.msi">Download</a></td>
+		<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMax_x64_1.4.1.msi">Download</a></td>
 		<tr>
 
 			<td align="center">32-bit</td>
-						<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMaya_x86_1.4.0.msi">Download</a></td>
+						<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMaya_x86_1.4.1.msi">Download</a></td>
 			<td rowspan="3">OpenCOLLADA for Maya [2010-2013]</td>
 		</tr>
 		<tr>
 
 			<td align="center">x64</td>
-						<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMaya_x64_1.4.0.msi">Download</a></td>
+						<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMaya_x64_1.4.1.msi">Download</a></td>
 		</tr>
 		<tr>
 			<td align="center">.zip</td>
