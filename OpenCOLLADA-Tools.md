@@ -16,12 +16,13 @@
 		<td align="center" rowspan="4">Windows</td>
 		<td align="center">32-bit</td>
 		<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMax_x86_1.4.1.msi">Download</a></td>
-		<td rowspan="2">OpenCOLLADA for 3ds Max [2009-2013]</td>
+		<td rowspan="2">OpenCOLLADA for 3ds Max [2009-2014]</td>
 	</tr>
 	<tr>
 
 		<td align="center">x64</td>
-		<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMax_x64_1.4.1.msi">Download</a></td>
+		<td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/COLLADAMax_x64_1.4.1.msi">Download [2009-2013]</a>
+<p><a href="http://collada.org/public_files/OpenCOLLADA/2014/COLLADAMax.dle">Download [2014] (Morph not yet supported)</a></p></td>
 		<tr>
 
 			<td align="center">32-bit</td>
