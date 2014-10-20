@@ -1,3 +1,4 @@
+## Stable builds:
 <table>
 	<tr>
 		
@@ -106,3 +107,5 @@
 			
 		</tr>
 	</table>
+## Current head of master:
+<a href="http://opencollada.fl4re.com">Latest binaries</a>
