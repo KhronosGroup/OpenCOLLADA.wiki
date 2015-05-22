@@ -1,4 +1,8 @@
-## Stable builds:
+## latest builds:
+<a href="http://opencollada.fl4re.com">Latest binaries</a>
+   <p> newest is the higher build number </p>
+
+## archives:
 <table>
     <tr>
         
@@ -46,7 +50,9 @@
             <td align="center"><a href="http://collada.org/public_files/OpenCOLLADA/2014/COLLADA_Maya_1.4.0_macosx.zip">Download</a></td>
         </tr>
     </tr>
-
+</table>
+## old stuff:
+<table>
     <tr>
         
         <td align="center" rowspan="5">1.3.0<br>2011-01-31</td>
@@ -109,5 +115,4 @@
             
         </tr>
     </table>
-## Current head of master:
-<a href="http://opencollada.fl4re.com">Latest binaries</a>
+
