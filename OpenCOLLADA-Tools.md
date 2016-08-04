@@ -1,4 +1,4 @@
-## latest builds:
+## latest builds (1.6.x):
 Max 2011, 2012, 2013, 2014, 2014 SP5, 2015, 2016, 2017
 
 Maya PC: 2011, 2012, 2013, 2014, 2015, 2016
@@ -8,6 +8,11 @@ Maya MAC: 2015, 2016
 **Click here ->>**
 <a href="http://opencollada.fl4re.com">Latest binaries</a>
    <p> newest is the higher build number </p>
+
+
+
+
+
 
 
 
