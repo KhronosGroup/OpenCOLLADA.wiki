@@ -23,7 +23,6 @@ Maya MAC: 2015, 2016, 2017 [NEW since v1.6.26]
 ## old stuff:
 <table>
     <tr>
-        
         <th align="center" width="100">Version</th>
         <th align="center" width="60">Type</th>
         <th align="center" width="90">System</th>
@@ -33,7 +32,6 @@ Maya MAC: 2015, 2016, 2017 [NEW since v1.6.26]
     </tr>
 
     <tr>
-        
         <td align="center" rowspan="5">1.4.1<br>2013-05-08</td>
         <td align="center" rowspan="4">.msi</td>
         <td align="center" rowspan="4">Windows</td>
