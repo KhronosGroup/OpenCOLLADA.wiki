@@ -8,6 +8,7 @@ Maya MAC: 2015, 2016, 2017 [NEW since v1.6.26]
 **Click here ->>**
 <a href="http://opencollada.fl4re.com">Latest binaries</a>
    <p> newest is the higher build number </p>
+<a href="https://www.dropbox.com/sh/wozct8jvzoa6rn8/AAC95Q0D5fNA-42FME4nEAz6a">Alternate link </a>
 
 
 
@@ -132,4 +133,3 @@ Maya MAC: 2015, 2016, 2017 [NEW since v1.6.26]
             
         </tr>
     </table>
-
