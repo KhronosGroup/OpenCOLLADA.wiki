@@ -13,8 +13,7 @@ https://github.com/fl4re/COLLADAMobu/releases for Motion BUilder
 ## old stuff
  Warning - opencollada.fl4re.com is no more !!
 
-
-<a href="https://www.dropbox.com/sh/jssp45b88jkcoql/AAC3w7Uzphp_8hbOOXlu7UcFa?dl=0"> this </a> is the link to the dropbox shared folder containing previous releases. Note that this will go away without a warning
+<a href="https://www.dropbox.com/sh/dzjyp1x8x5odt4d/AADX0hSFq34NyS5Ab5ssHDoCa?dl=0"> this </a> is the link to the cloud shared folder containing previous releases. This is a reliable Khronos hosted Dropbox. 
 
 ## very old stuff:
 <table>
